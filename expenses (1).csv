@@ -1,0 +1,9 @@
+id,date,category,description,amount
+1,2026-12-01,Food,Breakfast at canteen,60.00
+2,2026-12-01,Travel,Metro fare,40.00
+3,2026-12-02,Education,Notebook and pens,150.00
+4,2026-12-02,Food,Lunch,120.00
+5,2026-12-03,Bills,Mobile recharge,299.00
+6,2026-12-03,Entertainment,Movie ticket,250.00
+7,2026-12-04,Shopping,Headphones,799.00
+8,2026-12-05,Health,Medicines,180.00
